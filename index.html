@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minimal Sofa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #fafafa;
+      color: #222;
+    }
+
+    header {
+      padding: 6rem 10% 4rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: #666;
+      font-size: 1rem;
+    }
+
+    section {
+      padding: 4rem 10% 6rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .item {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+    }
+
+    .item-img {
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+      background-color: #e5e5e5;
+    }
+
+    .item-info {
+      padding: 1.5rem;
+    }
+
+    .item-info h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .item-info p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    footer {
+      padding: 3rem 10%;
+      font-size: 0.85rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sofa Collection</h1>
+    <p>공간에 맞게 선택하는 미니멀 쇼파</p>
+  </header>
+
+  <section>
+    <div class="grid">
+
+      <div class="item">
+        <div class="item-img" style="background-image:url('images/sofa1.jpg');"></div>
+        <div class="item-info">
+          <h3>Sofa 01</h3>
+          <p>1인 가구 / 원룸에 적합</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-img" style="background-image:url('images/sofa2.jpg');"></div>
+        <div class="item-info">
+          <h3>Sofa 02</h3>
+          <p>거실 중심 배치용</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-img" style="background-image:url('images/sofa3.jpg');"></div>
+        <div class="item-info">
+          <h3>Sofa 03</h3>
+          <p>카페 · 쇼룸 공간</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-img" style="background-image:url('images/sofa4.jpg');"></div>
+        <div class="item-info">
+          <h3>Sofa 04</h3>
+          <p>작업과 휴식을 동시에</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Minimal Sofa
+  </footer>
+
+</body>
+</html>
